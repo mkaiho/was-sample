@@ -17,6 +17,7 @@ RUN curl https://mise.run | sh \
   && echo 'eval "$(/root/.local/bin/mise activate bash)"' >> ~/.bashrc \
   && echo 'eval "$(/root/.local/bin/mise activate bash)"' >> ~/.bash_profile \
   && /root/.local/bin/mise use -g direnv \
+  && /root/.local/bin/mise use -g bun \
   && /root/.local/bin/mise use -g node@${NODE_VERSION} \
   && /root/.local/bin/mise use -g awscli \
   && /root/.local/bin/mise use -g aws-vault \

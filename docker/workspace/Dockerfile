@@ -24,6 +24,7 @@ RUN curl https://mise.run | sh \
   && echo 'export GPG_TTY="$(tty)"' >> ~/.bashrc \
   && eval "$(/root/.local/bin/mise activate bash)" \
   && npm install -g pnpm \
+  && npm install -g turbo \
   && npm install -g @anthropic-ai/claude-code \
   && npm install -g @openai/codex \
   && echo 'eval "$(direnv hook bash)"' >> ~/.bashrc \

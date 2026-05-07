@@ -42,3 +42,7 @@ yarn-error.log*
 
 # Docker volumes
 docker/mysql/data
+
+# AI agent skills
+.agents/skills/
+.claude/skills/
